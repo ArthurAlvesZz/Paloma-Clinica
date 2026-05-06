@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FDFCF0;
+  --color-champagne: #F7E7CE;
+  --color-nude-warm: #EAD8C0;
+  --color-stone-gold: #C5A059;
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory text-stone-900 selection:bg-champagne selection:text-stone-900;
+  }
+}

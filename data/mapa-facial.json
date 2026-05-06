@@ -1,0 +1,156 @@
+[
+  {
+    "id": "testa",
+    "name": "Testa",
+    "position": { "top": "15%", "left": "50%" },
+    "queixas": [
+      "linhas de expressão fixas",
+      "rugas ao levantar as sobrancelhas",
+      "flacidez",
+      "perda de contorno"
+    ],
+    "relacionadas": "A testa está fortemente ligada ao movimento muscular e sustenta as sobrancelhas e pálpebras superiores.",
+    "abordagens": [
+      "relaxamento muscular",
+      "bioestimuladores de colágeno",
+      "fios de PDO"
+    ],
+    "seguranca": "A indicação depende da avaliação individual. Relaxar músculos da testa exige cuidado para não pesar as sobrancelhas.",
+    "cta": "Quero avaliar minha testa"
+  },
+  {
+    "id": "olhos",
+    "name": "Olhos",
+    "position": { "top": "30%", "left": "50%" },
+    "queixas": [
+      "pés de galinha",
+      "sobrancelha caída",
+      "excesso de pele",
+      "olhar cansado"
+    ],
+    "relacionadas": "O olhar é a região de maior força expressiva de nossa face e envelhece refletindo cansaço estrutural.",
+    "abordagens": [
+      "relaxamento muscular preventivo",
+      "hidratação da pele palpebral",
+      "sustentação de supercílio"
+    ],
+    "seguranca": "Cuidar dos olhos exige planejamento para não alterar a naturalidade da sua expressão original.",
+    "cta": "Quero avaliar meu olhar"
+  },
+  {
+    "id": "olheiras",
+    "name": "Olheiras",
+    "position": { "top": "38%", "left": "50%" },
+    "queixas": [
+      "sombras profundas",
+      "pigmentação escura",
+      "bolsas de gordura",
+      "pele fina e arroxeada"
+    ],
+    "relacionadas": "Olheiras profundas frequentemente indicam perda de sustentação óssea nas maçãs do rosto.",
+    "abordagens": [
+      "preenchimento com ácido hialurônico",
+      "fios de revitalização",
+      "reestruturação do malar"
+    ],
+    "seguranca": "A região periocular é extremamente vascularizada; preencher apenas a calha lacrimal sem avaliar o malar pode piorar o aspecto.",
+    "cta": "Quero avaliar minhas olheiras"
+  },
+  {
+    "id": "malar",
+    "name": "Bochechas / Malar",
+    "position": { "top": "45%", "left": "30%" },
+    "queixas": [
+      "rosto derretido",
+      "perda de suporte e osso",
+      "bochechas caídas",
+      "bigode chinês aparente"
+    ],
+    "relacionadas": "As maçãs do rosto são as fundações de sustentação da face. Quando cedem, toda a região inferior cai.",
+    "abordagens": [
+      "preenchimento estrutural",
+      "bioestimuladores",
+      "reposicionamento dos coxins"
+    ],
+    "seguranca": "Estruturar o malar é criar bases fortes. A aplicação precisa ser profunda para evitar o aspecto 'fofão'.",
+    "cta": "Quero avaliar minha hidratação/sustentação"
+  },
+  {
+    "id": "labios",
+    "name": "Lábios",
+    "position": { "top": "68%", "left": "50%" },
+    "queixas": [
+      "lábios sem definição",
+      "perda de volume e inversão",
+      "assimetria de um dos lados",
+      "ressecamento crônico",
+      "código de barras ao redor"
+    ],
+    "relacionadas": "Os lábios perdem hidratção e filtro anatômico com a idade, e os dentes podem estar perdendo suporte elástico.",
+    "abordagens": [
+      "hidratação labial profunda",
+      "contorno anatômico",
+      "volumização sutil",
+      "avaliação da proporção oro-facial"
+    ],
+    "seguranca": "A indicação depende da avaliação estrita com sua face. O objetivo do planejamento é jamais padronizar sorrisos.",
+    "cta": "Quero avaliar meus lábios"
+  },
+  {
+    "id": "mandibula",
+    "name": "Mandíbula",
+    "position": { "top": "75%", "left": "25%" },
+    "queixas": [
+      "perda de contorno facial",
+      "sensação de rosto quadrado",
+      "linha divisória apagada com o pescoço",
+      "jowls (buldoguinho)"
+    ],
+    "relacionadas": "O contorno da mandíbula embute enquadramento e juventude, e o jowl reflete perda de colágeno.",
+    "abordagens": [
+      "definação de ângulos e contornos",
+      "tecnologias de tração (fios)",
+      "esvaziamento de gordura e bioestímulo"
+    ],
+    "seguranca": "A busca excessiva por mandíbulas marcadas pode masculinizar rostos femininos. O cuidado e o olho crítico formam nosso norte.",
+    "cta": "Quero avaliar meu contorno facial"
+  },
+  {
+    "id": "mento",
+    "name": "Queixo / Mento",
+    "position": { "top": "85%", "left": "50%" },
+    "queixas": [
+      "queixo para trás (retrognatismo)",
+      "flacidez sob o queixo (papada)",
+      "rosto em formato arredondado sem ponta",
+      "celulite mentoniana"
+    ],
+    "relacionadas": "O queixo finaliza e projeta o centro da face. Sem projeção do queixo, o pescoço pode parecer gordo sem ser.",
+    "abordagens": [
+      "preenchimento estabilizador",
+      "relaxamento do músculo mentoniano",
+      "adequação das proporções do perfil"
+    ],
+    "seguranca": "A projeção do mento é um dos pilares da harmonização não-óbvia; mudanças que ninguém percebe exatamente onde foram feitas.",
+    "cta": "Quero avaliar meu perfil e queixo"
+  },
+  {
+    "id": "pele",
+    "name": "Qualidade da Pele",
+    "position": { "top": "55%", "left": "70%" },
+    "queixas": [
+      "poros muito dilatados",
+      "manchas e melasa",
+      "rugas finas contínuas",
+      "falta de viço e elasticidade"
+    ],
+    "relacionadas": "A pele é o tecido mais visível; se o 'papel de parede' não for bom, a estrutura da 'parede' (osso/músculo) se perde.",
+    "abordagens": [
+      "skinboosters e peeling",
+      "bioestimuladores",
+      "lasers e tecnologia intradérmica"
+    ],
+    "seguranca": "Cuidar do terreno biológico (sua pele) antes do preenchimento aumenta exponencialmente a duração e beleza dos resultados.",
+    "cta": "Quero avaliar a saúde da minha pele"
+  }
+]
